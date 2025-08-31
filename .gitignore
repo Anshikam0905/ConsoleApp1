@@ -1,0 +1,13 @@
+# Ignore Visual Studio folder
+.vs/
+*.user
+*.suo
+*.vsidx
+
+# Build folders
+bin/
+obj/
+
+# Others
+*.log
+*.tmp
